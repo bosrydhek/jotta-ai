@@ -1,0 +1,5 @@
+{
+  "name": "JottaAI",
+  "description": "AI-native tool for scraping text content from public Facebook pages to Google Drive.",
+  "requestFramePermissions": []
+}
